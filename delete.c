@@ -4,31 +4,25 @@ int stack[5];
 int top = -1;
 
 int pop() {
-    if (top == -1) {
-        printf("Stack Underflow! \n");
-        
-    }
-    else {
-        int popped = stack[top];
-        top--;
-        printf("%d deleted from stack. \n", popped);
-        return popped;
-    }
+    
+    
+    int popped = stack[top];
+    top--;
+    printf("%d deleted from stack. \n", popped);
+    return popped;
+    
 }
 
 void show() {
-    if (top == -1) {
-        printf("Stack is empty.\n");
-    } else {
-        printf("Stack Elements are: \n");
-        for (int i = top; i>=0; i--) {
-            printf("%d\n", stack[i]);
-        }
+    
+    for (int i = top; i>=0; i--) {
+        printf("%d\n", stack[i]);
+        
     }
 }
 
 int main () {
-
+    
     int i, choices;
     int size = 5;
     
@@ -63,7 +57,7 @@ int main () {
             default:
                 printf("Invalid Choice !!!");
         }
-  
+        
         
     } while(choices != 3 );
     return 0;
